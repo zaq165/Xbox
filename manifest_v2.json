@@ -1,0 +1,38 @@
+{
+  "item": {
+    "id": "com.snakeband.wear",
+    "restype": "quick_app",
+    "name": "贪吃蛇",
+    "description": "手环贪吃蛇是一款专为小米手环 10 Pro（336×480 屏幕）设计的横版贪吃蛇小游戏，把表横过来就能玩。\n\n玩法：\n控制一条红色小蛇在网格纸场地上游走，吃彩色小豆子变长。每吃 2 颗身体加长一节（3→5 节），头和身体一样大、带大眼睛。碰墙不会死（贴墙滑行）；碰到其他蛇，直接把对方撞成一堆食物；只有撞到自己的尾巴才会结束。\n\n场上还有 5 条 AI 蛇（绿、蓝、紫、橙、青），会追食物、互相避让、也会互撞，撞死后爆出一堆豆子并在 2.2 秒后重生。左上角显示「长度：X」（白字黑描边）；右上角是半透明的「排行榜」面板，显示当前「第 X 名」和「最高 X」；最高纪录保存在手环本地。\n\n操作：\n左下角半透明摇杆控制转向，推得越满转得越快（带平滑，轻推慢转）；按住摇杆不动约 0.3 秒可以加速冲刺；在摇杆以外向左划一下，可以回到开始界面。全程约 30fps，单机离线、不联网、不收集任何数据，无广告、无内购、无第三方 SDK。\n\n界面：\n开始界面（蓝天绿地 + 红蛇 + 黄色「开始游戏」按钮）、设置（固定横版说明）、结算界面（再来一局 / 返回主页）；切到后台会自动暂停，回到前台继续。安装包约 78KB。\n\n适用设备：\n小米手环 10 Pro，以及同为 336×480 屏幕的小米手环 8 Pro / 9 Pro；手环 11（212×520）不适配。",
+    "preview": [
+      "media/preview-1.png",
+      "media/preview-2.png",
+      "media/preview-3.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "wwe",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.snakeband.wear.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {
+    "trialDownloads": {
+      "xmb10p": {
+        "version": "1.0.0",
+        "file_name": "downloads/trial/com.snakeband.wear.release.1.0.0.rpk",
+        "versionCode": 1
+      }
+    }
+  }
+}
